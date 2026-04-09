@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/txtSensorTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Leitura do Acelerômetro"
+        android:textSize="24sp"
+        android:layout_marginBottom="30dp"/>
+
+    <TextView
+        android:id="@+id/txtValores"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="X: 0 Y: 0 Z: 0"
+        android:textSize="20sp"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/txtStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sem movimento"
+        android:textSize="20sp"/>
+
+</LinearLayout>
